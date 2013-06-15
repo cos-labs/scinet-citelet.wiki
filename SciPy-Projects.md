@@ -18,3 +18,10 @@
 | Lippincott      | DONE     | DONE     | DONE       |          |          |
 | Royal Society   | DONE     | DONE     | DONE       |          |          |
 | NAS             | DONE     | DONE     | DONE       |          |          |
+
+* Python Components
+
+| Publisher       | Citation Parser | Reference Parser [HTML] | Reference Parser [TEXT] | Fixtures |
+| :-------------: | :-------------: | :---------------------: | :---------------------: | :------: |
+| Highwire        | DONE            | DONE                    |                         |          |
+| Wiley           | DONE            | DONE                    |                         |          |
