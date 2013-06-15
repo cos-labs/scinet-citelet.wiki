@@ -4,6 +4,9 @@
 
 * Safari Extension
 
+* Utilities
+    * Convert PubMed XML to CSL XML / JSON
+
 * JavaScript Components
 
 | Publisher       | Detector | Citation | References | Contacts | Fixtures |
