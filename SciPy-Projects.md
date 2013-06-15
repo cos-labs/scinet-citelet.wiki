@@ -1,0 +1,20 @@
+# Potential Projects for SciPy 2013
+
+* Firefox Extension
+
+* Safari Extension
+
+* JavaScript Components
+
+| Publisher       | Detector | Citation | References | Contacts | Fixtures |
+| :-------------: | :------: | :------: | :--------: | :------: | :------: |
+| PLoS            | DONE     | DONE     | DONE       | DONE     |          |
+| Frontiers       | DONE     | DONE     | DONE       | DONE     |          |
+| PubMed Central  | DONE     | DONE     | DONE       | DONE     |          |
+| ScienceDirect   | DONE     | DONE     | DONE       | DONE     |          |
+| Wiley           | DONE     | DONE     | DONE       | DONE     |          |
+| Highwire        | DONE     | DONE     | DONE       | DONE     |          |
+| Ovid            | DONE     | DONE     | DONE       |          |          |
+| Lippincott      | DONE     | DONE     | DONE       |          |          |
+| Royal Society   | DONE     | DONE     | DONE       |          |          |
+| NAS             | DONE     | DONE     | DONE       |          |          |
