@@ -26,8 +26,9 @@
 | Highwire        | DONE     | DONE     | DONE       | DONE     |          |
 | Ovid            | DONE     | DONE     | DONE       |          |          |
 | Lippincott      | DONE     | DONE     | DONE       |          |          |
-| Royal Society   | DONE     | DONE     | DONE       |          |          |
-| NAS             | DONE     | DONE     | DONE       |          |          |
+| AIP Publishing  |          |          |            |          |          |
+| IEEE            |          |          |            |          |          |
+
 
 * Python Components
 
