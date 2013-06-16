@@ -13,6 +13,7 @@
     * Rewrite modal dialog
 
 * Firefox Extension
+    * https://developer.mozilla.org/en-US/docs/XUL/School_tutorial/Getting_Started_with_Firefox_Extensions
 
 * Safari Extension
 
