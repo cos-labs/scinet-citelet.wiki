@@ -1,11 +1,18 @@
 # Potential Projects for SciPy 2013
 
+* Chrome Extension
+    * Style Options page
+    * Rewrite modal dialog
+
 * Firefox Extension
 
 * Safari Extension
 
 * Utilities
     * Convert PubMed XML to CSL XML / JSON
+    * API Wrappers
+        * CrossRef
+        * Mendeley
 
 * JavaScript Components
 
