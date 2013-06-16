@@ -19,19 +19,20 @@
 
 * JavaScript Components
 
-| Publisher       | Detector | Citation | References | Contacts | Fixtures |
-| :-------------: | :------: | :------: | :--------: | :------: | :------: |
-| PLoS            | DONE     | DONE     | DONE       | DONE     |          |
-| Frontiers       | DONE     | DONE     | DONE       | DONE     |          |
-| PubMed Central  | DONE     | DONE     | DONE       | DONE     |          |
-| ScienceDirect   | DONE     | DONE     | DONE       | DONE     |          |
-| Wiley           | DONE     | DONE     | DONE       | DONE     |          |
-| Highwire        | DONE     | DONE     | DONE       | DONE     |          |
-| Ovid            | DONE     | DONE     | DONE       |          |          |
-| Lippincott      | DONE     | DONE     | DONE       |          |          |
-| AIP Publishing  |          |          |            |          |          |
-| IEEE            |          |          |            |          |          |
-| PeerJ           |          |          |            |          |          |
+| Publisher         | Detector | Citation | References | Contacts | Fixtures |
+| :---------------: | :------: | :------: | :--------: | :------: | :------: |
+| PLoS              | DONE     | DONE     | DONE       | DONE     |          |
+| Frontiers         | DONE     | DONE     | DONE       | DONE     |          |
+| PubMed Central    | DONE     | DONE     | DONE       | DONE     |          |
+| ScienceDirect     | DONE     | DONE     | DONE       | DONE     |          |
+| Wiley             | DONE     | DONE     | DONE       | DONE     |          |
+| Highwire          | DONE     | DONE     | DONE       | DONE     |          |
+| Ovid              | DONE     | DONE     | DONE       |          |          |
+| Lippincott        | DONE     | DONE     | DONE       |          |          |
+| AIP Publishing    |          |          |            |          |          |
+| IEEE              |          |          |            |          |          |
+| PeerJ             |          |          |            |          |          |
+| Roy. Soc. Chem.   |          |          |            |          |          |
 
 * Python Components
 
