@@ -1,5 +1,10 @@
 # Potential Projects for SciPy 2013
 
+* Non-technical projects
+    * Identify journals to parse
+    * Find free content from each journal
+    * Create test cases
+
 * Bookmarklet
     * Optionally send data when detection fails
 
