@@ -1,5 +1,8 @@
 # Potential Projects for SciPy 2013
 
+* Bookmarklet
+    * Optionally send data when detection fails
+
 * Chrome Extension
     * Style Options page
     * Rewrite modal dialog
@@ -28,7 +31,7 @@
 | Lippincott      | DONE     | DONE     | DONE       |          |          |
 | AIP Publishing  |          |          |            |          |          |
 | IEEE            |          |          |            |          |          |
-
+| PeerJ           |          |          |            |          |          |
 
 * Python Components
 
