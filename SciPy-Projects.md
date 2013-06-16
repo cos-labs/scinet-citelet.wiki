@@ -36,6 +36,7 @@
 | Lippincott        | DONE     | DONE     | DONE       |          |          |
 | AIP Publishing    |          |          |            |          |          |
 | IEEE              |          |          |            |          |          |
+| eLife             |          |          |            |          |          |
 | PeerJ             |          |          |            |          |          |
 | Roy. Soc. Chem.   |          |          |            |          |          |
 | MetaPress         |          |          |            |          |          |
