@@ -33,6 +33,7 @@
 | IEEE              |          |          |            |          |          |
 | PeerJ             |          |          |            |          |          |
 | Roy. Soc. Chem.   |          |          |            |          |          |
+| MetaPress         |          |          |            |          |          |
 
 * Python Components
 
