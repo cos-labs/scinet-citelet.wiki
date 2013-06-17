@@ -16,6 +16,8 @@
     * https://developer.mozilla.org/en-US/docs/XUL/School_tutorial/Getting_Started_with_Firefox_Extensions
 
 * Safari Extension
+    * http://developer.apple.com/library/safari/#documentation/Tools/Conceptual/SafariExtensionGuide/Introduction/Introduction.html
+    * http://arstechnica.com/apple/2010/06/safari-5-extensions-how-to-develop/
 
 * Utilities
     * Convert PubMed XML to CSL XML / JSON
