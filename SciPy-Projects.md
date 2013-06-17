@@ -1,5 +1,8 @@
 # Potential Projects for SciPy 2013
 
+* Resources
+    * Example articles: https://docs.google.com/spreadsheet/ccc?key=0Ahtc_QrXguAwdHZHTE5TM0dxMll3Mkc0V1d3MnBpZmc&usp=sharing
+
 * Non-technical projects
     * Identify journals to parse
     * Find free content from each journal
