@@ -13,7 +13,9 @@
     * Rewrite modal dialog
 
 * Firefox Extension
+    * XUL / Extension vs. SDK / Addon
     * https://developer.mozilla.org/en-US/docs/XUL/School_tutorial/Getting_Started_with_Firefox_Extensions
+    * https://addons.mozilla.org/en-US/developers/docs/sdk/latest/dev-guide/tutorials/index.html
 
 * Safari Extension
     * http://developer.apple.com/library/safari/#documentation/Tools/Conceptual/SafariExtensionGuide/Introduction/Introduction.html
