@@ -66,3 +66,6 @@
 | Frontiers       |                 |                         |                         |          |
 | ScienceDirect   |                 |                         |                         |          |
 | Springer        |                 |                         |                         |          |
+| eLife           |                 |                         |                         |          |
+| PeerJ           |                 |                         |                         |          |
+| MetaPress       |                 |                         |                         |          |
