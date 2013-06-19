@@ -7,6 +7,7 @@
     * Identify journals to parse
     * Find free content from each journal
     * Create test cases
+    * Write blog post
 
 * Testing
     * JavaScript components
