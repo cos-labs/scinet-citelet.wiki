@@ -14,7 +14,8 @@
         * Jasmine http://pivotal.github.io/jasmine/
     * Python components
 
-* Bookmarklet
+* Browser Bookmarklet
+    * Status message: new / updated / old
     * Optionally send data when detection fails
 
 * Chrome Extension
@@ -33,6 +34,7 @@
 * Utilities
     * Convert PubMed XML to CSL XML / JSON
     * API Wrappers
+        * PubMed
         * CrossRef
         * Mendeley
 
