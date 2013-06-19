@@ -8,6 +8,11 @@
     * Find free content from each journal
     * Create test cases
 
+* Testing
+    * JavaScript components
+        * Jasmine http://pivotal.github.io/jasmine/
+    * Python components
+
 * Bookmarklet
     * Optionally send data when detection fails
 
@@ -40,6 +45,7 @@
 | ScienceDirect     | DONE     | DONE     | DONE       | DONE     |          |
 | Wiley             | DONE     | DONE     | DONE       | DONE     |          |
 | Highwire          | DONE     | DONE     | DONE       | DONE     |          |
+| Springer          | DONE     | DONE     | DONE       |          |          |
 | Ovid              | DONE     | DONE     | DONE       |          |          |
 | Lippincott        | DONE     | DONE     | DONE       |          |          |
 | AIP Publishing    |          |          |            |          |          |
@@ -55,3 +61,7 @@
 | :-------------: | :-------------: | :---------------------: | :---------------------: | :------: |
 | Highwire        | DONE            | DONE                    |                         |          |
 | Wiley           | DONE            | DONE                    |                         |          |
+| PLoS            | DONE            | DONE                    |                         |          |
+| Frontiers       |                 |                         |                         |          |
+| ScienceDirect   |                 |                         |                         |          |
+| Springer        |                 |                         |                         |          |
