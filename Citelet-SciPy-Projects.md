@@ -11,7 +11,7 @@
 
 * Testing
     * JavaScript components
-        * Jasmine http://pivotal.github.io/jasmine/
+        * Jasmine http://jasmine.github.io/
     * Python components
 
 * Browser Bookmarklet
